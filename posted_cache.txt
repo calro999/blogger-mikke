@@ -571,3 +571,4 @@ gokumin:10000015
 qlabroom:10000942
 kishi-gum:10032790
 auc-kaei-trading:10000379
+futaba-corp:10007300
