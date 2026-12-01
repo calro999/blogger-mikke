@@ -574,3 +574,4 @@ auc-kaei-trading:10000379
 futaba-corp:10007300
 plata:10015092
 basicbag:10000337
+basicbag:10000583
