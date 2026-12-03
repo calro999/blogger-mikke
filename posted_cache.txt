@@ -589,3 +589,4 @@ vaps2shop:10010242
 gosunwood:10006264
 toytoifactory:10007638
 festival-plaza:10068418
+futaba-corp:10007306
