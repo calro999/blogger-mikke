@@ -593,3 +593,4 @@ futaba-corp:10007306
 basicbag:10000315
 possee:10000505
 tigercat:10046328
+comfort-home:10001526
