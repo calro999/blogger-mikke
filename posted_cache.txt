@@ -603,3 +603,4 @@ r-mart-plus:10029974
 signwhite:10000755
 unique-store:10000196
 evelyn:10000127
+shimataro:10000523
