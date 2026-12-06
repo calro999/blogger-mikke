@@ -613,3 +613,4 @@ enishido:10001031
 festival-plaza:10068070
 machida:10543824
 tigercat:10045537
+basicbag:10000198
