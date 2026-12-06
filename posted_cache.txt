@@ -621,3 +621,4 @@ sanyodo-shop:10031738
 tigercat:10043446
 lucky13:10249077
 festival-plaza:10068074
+kishi-gum:10032587
