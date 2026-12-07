@@ -630,3 +630,4 @@ basicbag:10000294
 tigercat:10046105
 basicbag:10000256
 gosunwood:10008523
+kato-shoten-japan:10007154
