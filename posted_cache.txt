@@ -638,3 +638,4 @@ miyabi99:10012912
 tigercat:10034645
 kishi-gum:10032686
 futaba-corp:10007309
+kishi-gum:10032542
