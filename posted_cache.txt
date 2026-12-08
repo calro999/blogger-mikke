@@ -633,3 +633,4 @@ gosunwood:10008523
 kato-shoten-japan:10007154
 kishi-gum:10032690
 yy-battery:10001729
+edion:10916988
