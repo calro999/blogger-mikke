@@ -675,3 +675,4 @@ yasutokushop:10002360
 settle:10000000
 sloth-l:10001567
 tigercat:10046538
+horiku:10269060
