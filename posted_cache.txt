@@ -671,3 +671,4 @@ wilmart:10034877
 auc-my-mama:10035135
 basicbag:10000416
 hiroland:10001033
+yasutokushop:10002360
