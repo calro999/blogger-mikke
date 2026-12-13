@@ -679,3 +679,4 @@ horiku:10269060
 festival-plus:10072746
 dolemi-shop:10002598
 sloth-l:10001619
+shimataro:10000416
