@@ -688,3 +688,4 @@ festival-plaza:10060000
 basicbag:10000475
 a-honoka:10033191
 greenocean:10035392
+chocotto:10050690
