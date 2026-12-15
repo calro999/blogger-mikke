@@ -701,3 +701,4 @@ noahs-ark:10108732
 auc-my-mama:10034593
 u-new:10021916
 epln:10017115
+goodgoodsshop:10000824
