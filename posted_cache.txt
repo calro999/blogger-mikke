@@ -757,3 +757,4 @@ lotus-sound:10038038
 venus-wear:10002154
 machida:10543826
 kishi-gum:10029467
+shimataro:10000518
