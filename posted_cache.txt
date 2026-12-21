@@ -767,3 +767,4 @@ the-ciel:10020519
 clown-b:10001636
 goods-beauty:10012592
 festival-plaza:10068231
+meikeishop:10000262
