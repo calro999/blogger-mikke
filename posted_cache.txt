@@ -773,3 +773,4 @@ wisdomspirit:10000047
 kiraku2017:10002402
 e-shop55:10012784
 hakuhakushop:10000005
+k2-shop:10023491
