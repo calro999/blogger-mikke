@@ -794,3 +794,4 @@ k2-shop:10023527
 greenocean:10035291
 horiku:10279679
 epln:10017591
+wasshoi-mura:10024707
