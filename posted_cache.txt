@@ -814,3 +814,4 @@ kishi-gum:10032569
 kishi-gum:10032466
 gacha-samurai:10015840
 tigercat:10045539
+hinosyopu:10004089
