@@ -854,3 +854,4 @@ colawinwin:10000988
 horiku:10378623
 amu-shop22:10001412
 kind-pick:10115007
+seatosnowfactory:10026614
