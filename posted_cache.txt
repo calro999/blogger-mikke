@@ -882,3 +882,4 @@ wastore-7:10011389
 yamaseifashion:10023016
 pompshop:10001792
 aishinonline:10001814
+yuzurand:10001104
